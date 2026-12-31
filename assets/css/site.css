@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+:root {
+  color-scheme: light;
+  --paper: #ffffff;
+  --ink: #202322;
+  --muted: #696e6d;
+  --rule: #ffffff;
+  --accent: #245c86;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.72;
+}
+
+.page-shell {
+  width: min(100% - 3rem, 66rem);
+  margin: 0 auto;
+  padding: 1.5rem 0 5rem;
+}
+
+.site-header {
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.site-name {
+  color: var(--ink);
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.curriculum {
+  max-width: 42rem;
+  margin: 3.5rem auto 0;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 400;
+  line-height: 1.25;
+  scroll-margin-top: 1.5rem;
+  font-family: "Averia Serif Libre", serif;;
+}
+
+h1 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(2.4rem, 6vw, 3.5rem);
+}
+
+h2 {
+  margin: 3.25rem 0 0.75rem;
+  font-size: clamp(1.65rem, 4vw, 2rem);
+}
+
+h3 {
+  margin: 2rem 0 0.5rem;
+  font-size: 1.35rem;
+}
+
+p,
+ul,
+ol,
+blockquote {
+  margin: 0 0 1.15rem;
+}
+
+ul,
+ol {
+  padding-left: 1.35rem;
+}
+
+li {
+  padding-left: 0.15rem;
+}
+
+li + li {
+  margin-top: 0.3rem;
+}
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.16em;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+blockquote {
+  margin: 2rem 0;
+  padding-left: 1.1rem;
+  border-left: 1px solid var(--accent);
+  font-size: 1.3rem;
+  font-style: italic;
+}
+
+.book-image {
+  float: right;
+  width: min(100%, 10.5rem);
+  margin: 0.3rem 0 1.25rem 1.75rem;
+}
+
+.book-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.book-image figcaption {
+  margin-top: 0.45rem;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-style: italic;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.sidenote {
+  float: right;
+  clear: right;
+  width: 10rem;
+  margin: 0.2rem -12rem 1rem 2rem;
+  padding-left: 0.75rem;
+  border-left: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.sidenote-label {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-style: italic;
+}
+
+@media (max-width: 70rem) {
+  .sidenote {
+    float: none;
+    clear: both;
+    width: auto;
+    margin: 1.25rem 0;
+    padding-left: 0.9rem;
+  }
+}
+
+@media (max-width: 38rem) {
+  body {
+    font-size: 1.05rem;
+  }
+
+  .page-shell {
+    width: min(100% - 2rem, 42rem);
+    padding-top: 1rem;
+  }
+
+  .curriculum {
+    margin-top: 2.5rem;
+  }
+
+  .book-image {
+    width: min(42%, 9rem);
+    margin-left: 1rem;
+  }
+}
+
+@media (max-width: 22rem) {
+  .book-image {
+    float: none;
+    width: min(70%, 10rem);
+    margin: 0 auto 1.25rem;
+  }
+}

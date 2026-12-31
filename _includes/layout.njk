@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title or "CS Curriculum" }}</title>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="site-name" href="/">Fulfilling Computer Science Experience</a>
+    </header>
+    <main class="curriculum">
+      {{ content | safe }}
+    </main>
+  </div>
+</body>
+</html>
