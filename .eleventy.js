@@ -1,6 +1,7 @@
 import { katex } from "@mdit/plugin-katex";
 
 export default function (eleventyConfig) {
+  eleventyConfig.ignores.add("README.md");
   eleventyConfig.addPassthroughCopy("assets");
 
   eleventyConfig.amendLibrary("md", (markdown) => {
