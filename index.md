@@ -10,7 +10,12 @@ title: FSCE Curriculum
   - [Reading and Writing](#reading-and-writing)
   - [Learning and Metacognition](#learning-and-metacognition)
   - [Critical Thinking and Reasoning](#critical-thinking-and-reasoning)
-  - [Programming Fundamentals \[work in progress\]](#programming-fundamentals-work-in-progress)
+  - [Programming](#programming)
+    - [Systematic Program Design](#systematic-program-design)
+    - [Programming Languages: Part A, B and C](#programming-languages-part-a-b-and-c)
+  - [Teaching](#teaching)
+    - [Uncommon Sense Teaching](#uncommon-sense-teaching)
+    - [JavaScript: The Hard Parts](#javascript-the-hard-parts)
   - [Design Patterns](#design-patterns)
   - [Computer Architecture](#computer-architecture)
     - [The Elements of Computing Systems](#the-elements-of-computing-systems)
@@ -23,14 +28,15 @@ title: FSCE Curriculum
     - [Some Tips](#some-tips)
   - [Mathematics](#mathematics)
     - [FAQ](#faq)
-  - [Algorithms \[work in progress\]](#algorithms-work-in-progress)
-  - [CS Tools \[work in progress\]](#cs-tools-work-in-progress)
+  - [Algorithms and Data Structures](#algorithms-and-data-structures)
+  - [CS Tools](#cs-tools)
+    - [The Missing Semester Course](#the-missing-semester-course)
+    - [Head First Git](#head-first-git)
+    - [Unix Power Tools](#unix-power-tools)
   - [CS Ethics](#cs-ethics)
   - [Communication Skills](#communication-skills)
-  - [Accounting and Personal Finance \[*work in progress*\]](#accounting-and-personal-finance-work-in-progress)
-  - [Artifical Intelligence \[work in progress\]](#artifical-intelligence-work-in-progress)
-  - [Databases](#databases)
-  - [Web Development](#web-development)
+  - [Accounting and Personal Finance](#accounting-and-personal-finance)
+  - [Final Notes](#final-notes)
 
 
 I don't recommend thinking of this as a strict roadmap. Instead, think of it as a curated list of resources and tips from someone who loves computer science and wants to share what actually worked for them. I tried my best to explain how I felt *while* learning and the moments things started to click. I think this is what most curriculums like [OSSU](https://cs.ossu.dev/#curriculum) or [Teach Yourself Computer Science](https://teachyourselfcs.com/) miss: The human element.
@@ -165,18 +171,97 @@ The course is based on the book *A Mind For Numbers*, so you can read it instead
 - [**Understanding Medical Research**](https://www.coursera.org/learn/medical-research): The course will teach you how to read a medical paper and how to know if it's a good one.
 
 
-## Programming Fundamentals [work in progress]
-This section is work in progress. The resources I recommend:
-- **Systematic Program Design**
-- **PLABC**. prerequisite: ***Basic Java OOP knowledge and understanding of basic ideas like the so-called "polymorphism"***
-- **JavaScript The Hard Parts**
+## Programming
+### Systematic Program Design
+Most courses teach a programming language, but there so few like this one.
+This course is an attempt to teach student how to think and solve problems like experienced programmers, people like *Peter Norvig*. You might have heard about Peter, he's great programmer and his solutions tend to be so beautiful and elegant. And he has a very interesting approach to solving problems. This course, based on the amazing book How to Design Programs, teaches you subtle programming skills in a way that's extremely direct and explicit. The idea is brilliant: using *Design Recipes*, a step by step solution to solve a problem, inspired from how great programmers solve problems. If you've taken courses on pedgaogy and learning you'll immediately notice that this course is doing something really amazing and different.
+
+But allow me go off a tengent a little bit: when we tell a beginner "you should think like a programmer" or "focus on problem solving and critical thinking and not the syntax", we're not helping them! It sounds like a good advice but it's not useful! I still remember how it feels to hear such advice and it's very frsustrating.
+
+I didn't realize how important it was immediately. I used to hear that "you should learn functional programming because it will change the way you think about programming" and so on, but I never found someone explains how that works. If you feel the same, then I hope that after taking this course you'll have some realizations. Yeah, functional programming - and especially this course - might rewire your brain forever!
+
+Studying FP also helps students internalize very fundamental concepts like what *evaluation* is about and what are *values* and *expressions*.
+
+Functional programming also teaches you how to see everything as function. Combined with the previous point about evaluation, it completely changed my perspective about many things.
 
 
-<!-- ## Legal Literacy
+Here's an example: when I was learning about promises in JavaScript - a very challenging concept. I would see some code like this:
+```
+let p = fetch(URL).then(f1).then(f2);
+```
+It didn't click; most tutorials didn't explain what was going on. and I didn't even blame myself for not understanding, I felt, man those tutorials are doing something wrong! they don't explain how things evaluate!
 
-Understand the laws of your country. Learn some vocabulary. Learn your rights as a citizen, as a renter (what the landlord can and can't do), as an employee, etc.
- -->
+what I was seeing is the following:
 
+```
+let p = dot(dot(fetch(URL), then(f1)), then(f2))
+```
+
+I kept asking myself: what does fetch(URL) evaluate to? And what happens when I call then(f1) on whatever that evaluates to, and so on? After some time and thanks to some good resources, it clicked. And once I understood how things evaluate, everything made sense, it became really simple: I was even capable of writing [my own version](https://gist.github.com/elfaidi-ghassen/afcbe60ca9039d74be93d568c01bc19e) of `Promise.all` function, which is considered a quite advanced promise challenge.
+
+A year after taking SPD, I noticed that it even changed the way I see math. For example when I studied Linear Programming problems in mathematical optimization, when I'm faced with a homework problem or in exam, I found myself spending some time trying to understand the shape of data (a key idea in SPD)
+
+Here a very simple example, let's say we have a graph G=(V, E) I start to think, what does V and E evaluate to? I see it as `G=({1, 2, 3, 4}, {{1, 2}, {2, 3}})`. When someone introduces some new symbol I immediately try to reason about its *shape* - its data representation.
+
+And then writing the following seems obvious:
+
+`for all e in V, for all i, j in E, ...`
+
+Understanding the shape of data actually helps in problem solving.
+
+I also believe my math skills in general improved a bit thanks to that course. I remember I was stuck in a problem in a probability exam, it was hard, then I started making examples (another key concept in SPD), imagining the "data", the shape of input, and suddenly it clicked - at that moment SPD immediately crossed my mind and I felt so happy.
+
+Finally, at the very least, I think studying that course will help you get the most out of the Dan Grossman's *Programming Languages* course, which is by far the one of the best and most useful course I have ever taken.
+
+Gregor Kiczales isn't that kind of professor who says "this course will change how you think forever", it seems he is way too nice! he's not a marketing guy. But you should trust the teacher! learning is a relationship, you're not "self-taught", if you can't trust the teacher and material, it's harder to learn well.
+
+I still remember when I was taking this course in the summer of first year at university, I would see some of my friends and classmates studying React and talking about fancy new technologies. Honestly it was painful and sometimes I'd feel I'm wasting my time. I think I could have learned even more, or at the very least, had more fun while learning, if I trusted the material more.
+
+### Programming Languages: Part A, B and C
+> "but if you have big ideas, you have to use big words to express them, haven't you?" - Anne of Green Gables
+
+This course will take the foundation and intuitions you built in Systematic Program Design and offer you a mesmerizing experience through the realm of programming languages. This is probably the most useful programming course out there. Dan Grossman is such a great teacher, his love for programming and programming languages is contagious!
+
+The course uses three languages ML, Racket and Ruby to teach so many important ideas and concepts in programming languages. By the end of the course you'd start to see programming languages very differently.
+
+The course starts off with some really important definition like what's an expression, a value.
+
+> A value is an expression that evaluates to itself
+
+That is one of my favorite definitions in computer science, it's so beautiful and elegant.
+
+Also, the first time I hear the term *binding* was in this course, and I didn't get it at first. For example a statement like `x = 10`. I'm used to hear terms like assignment or "we assign the value 10 to x", but professor Dan used the term binding or "to bind x to the value 10" or "x is bound to 10".
+
+Basically a binding is a mapping (which is also a very useful term in CS and Math, think of a hash map or dictionary, you map keys to values), i.e. "to map x the value 10", this is important because we can bind names to value, it's a more general concept than assignment.
+
+For example, when you define a function, you're also creating a binding. Same when you import a function in python for instance, `from math import sqrt`. That statement creates a binding, i.e. it maps the name sqrt to the function (object).
+
+This will become even clearer when the concept of environment is explained. (It's often called "context" instead in the JavaScript world)
+
+One of benefits of the course is that it helps you build a powerful vocabulary of terms and concepts to discuss programming languages and programming problems with high precision, I felt like I'm a more mature programmer after the course. For instance I wrote this [question](https://stackoverflow.com/questions/79537353/how-does-the-left-hand-side-lhs-of-an-assignment-evaluate-in-c) on StackOverflow trying to discuss a problem I found when trying to understand how pointers evaluate in C (I used to think C is a normal language :D), I didn't use to be able to articulate my thoughts about programs like that before!
+
+
+> The purpose of software is to take simple language constructs and combine them with human ingenuity to create complex systems. - Dan Grossman
+
+A final note, unlike what the course suggest, I actually recommend studying OOP in some statically typed language like Java or C# first, I think it would improve you learning experience.
+
+## Teaching
+### Uncommon Sense Teaching
+
+> "Learning isn't always fun"
+
+> "The art of teaching is making learning seem worth the effort, even when it's difficult."
+
+
+I really believe improving one's teaching skill is a great idea because we're all teachers in a way or another, be it at work explaining something to a colleagues or at home understanding why your children are stuggling at something.
+
+In Uncommon Sense Teaching, an engineer, a neuroscientist and a teacher teamed up to create one of the coolest learning experiences I've ever had the pleasure to see.
+
+
+### JavaScript: The Hard Parts
+This course is only available on Masters.dev (previously, FrontendMasters).
+You may wonder why is a JavaScript course is here. Simply put, Will Sentance, the instructor, is such a talented teacher. So much that I think watching him explain programming concepts iteslf is a learning experience.
+The course also explains JavaScript well, including asyncronous programming, closures, and so on. If you've taken Progaramming Languages, you'll notice how he's actually explaining deep concepts like evaluation in a way that's accessible to everyone.
 
 ## Design Patterns
 Pre-requiste: Basic UML knowledge. I *highly* recommend reading the first couple of chapters of UML Distilled, by Martin Fowler.
@@ -418,19 +503,65 @@ It can help you with interviews. It can help you when you take courses in other 
 
 
 
-## Algorithms [work in progress]
-Oh boy I have a lot to say about this....
-The recommended resources is the book series: Algorithms Illuminated
+## Algorithms and Data Structures
+The recommended resources is the book series: *Algorithms Illuminated* by Tim Roughgarden.
+There is also a course by Tim on EdX and Coursera. It's a great course and it's worth taking alongside the books.
+
+<img width="100%" src="/assets/images/books/algo.png" alt=""/>
+
+But we have a lot prerequistes! Before starting you need to take a discrete math course, you should be comfortable writing and understanding proofs, you should have some programming experience and comfortable writing recursive functions. Knowing something about Big Oh notation and some knowledge about graphs is recommended. And basic knowledge in data structures, including stacks and queues, could helps.
+
+All that is needed because this stuff you're going to study is *hardcore*. This is some serious computer science stuff, and trust you're gonna love it, just be patient and take it slow.
+
+The reason for taking this course is not to become a better programmer, though it will certainly help (for example, through data structures)
+But what makes this course worthwhile is that you'll see so many *beautiful* algorithms. You'll learn about *the greatest hits in computer science*, as Tim calls them. And more importantly, you'll learn how to *prove the correctness* of those algorithms. You'll have fireworks in your brain whenver you finally get *why* an algorithm is correct. You've got to experience this feeling.
+
+The books coverage of data structure is particularly beautiful, it doesn't focus on implementation details. Tim is very rigorous but he's *down-to-earth*, he'll teach you how to use data structures really well to solve real problems. I still remember how happy I felt when I finally understood that Binary Search Tree is actually useful, I used to think it's just for leetcode problems!. You'll also learn about heaps (also know as, PriorityQueue), and one of my favorite data sturctures of all time: bloom filters, which are like hashmaps... except sometimes they don't work correctly... well I won't spoil it for you!
 
 
-## CS Tools [work in progress]
+## CS Tools
 <!-- ### Mastering Git and Github (work in progress) -->
-This section work in progress.
-The resources I recommend:
-- Head First Git
-- The Missing Semester
-- Unix Power Tools
-- Practical Vim
+### The Missing Semester Course
+Three MIT graduates: Anish, Jon, and Jose, teamed up to create what they consider The Missing Semester of Your CS Education. They teach how to use the terminal really well, SSH, using AI agents, version control fundamentals, debugging and profiling, Vim, docker and CI/CD basics and much more.
+I have no idea how they managed to compress so much knowledge in such short lecures. But they did so well.
+
+Many CS students I've seen really hated the command line and found it slow and clunky. I don't blame them, I felt like that before because I simply never saw an actual *workflow*. We need to reduce the friction and help ourselves start loving the terminal.
+
+**If you are a Windows user**, you have some work to do, it's recommend that you install linux alongside Windows (it's called *dual boot*), you'd be able to choose which OS to run when you start your computer. Or at the very least, install WSL. (like seriously, you must do that at the very least). Make it the default shell in the terminal so that when you open the terminal app it's there. You should also install AutoHotKey (or something similar) and create a shortcut e.g. `Ctrl + Shift + Enter` to open the terminal. One of the best things I did is to bind the Caps Lock key to work as Ctrl. it's very convenient.
+
+<!-- ```
+^+Enter::
+    Run, wt.exe ; windows terminal
+``` -->
+
+You probably should also install `zoxide` (I can't count the number of people I know who started to love the command line just by trying zoxide). If you use VS code, be aware that you can open vscode in the current folder using `code .`
+You'll slowly start to pick new commands, it's totally okay to find it overwhelming at first. But keep at it. It's worth it. 
+I
+
+<figure class="book-image">
+    <img src="/assets/images/books/hfg.png" alt="Cover of Head First Git">
+    <!-- <figcaption>DM</figcaption> -->
+</figure>
+
+
+### Head First Git
+I believe mastering *git* is one of the most instantly rewarding skills.
+
+I recommend reading *Head First Git*. I love the Head First series, even though it's full of silly drawings that I don't really care for. The content itself is often superb! Head First Git contains some of the best explanations and analogies for Git I've ever seen. The book focuses on git's data model, branching, conflicts and fixing mistakes, collaborating with others using different branches, and even how to collaborate within the same branch, It also covers some of best practices and also has a pretty good coverage Github - although it's not the main focus of the book. After reading the book I was able to carry out what I like call "git surgery", moving commits around and fixing disasters.
+
+The Bottom Line: If you want to learn how git works and immediately start to work with others and contribute to open source, this is a great option.
+
+<figure class="book-image">
+    <img src="/assets/images/books/power.png" alt="Cover of Unix Power Tools">
+    <!-- <figcaption>DM</figcaption> -->
+</figure>
+
+### Unix Power Tools
+We recommend that you build this simple habit, every day spend a couple of minutes read a page or two of this book. It's full of command line concepts, history, tips and tricks. You won't get bored.
+
+
+
+<!-- - Practical Vim -->
 
 <!-- 
 - Mastering Git and Github / Head First Git
@@ -504,7 +635,7 @@ The FCSE Curriculum takes the view is that meaninful communication and connectio
 
 
 
-## Accounting and Personal Finance [*work in progress*]
+## Accounting and Personal Finance
 
 We recommend that you learn the basics of accounting. It's can help you understand financial discussions and the language of business. With these fundamentals you'll be able to grasp newer concepts faster.
 
@@ -525,16 +656,28 @@ Concepts that you'll learn: assets, liabilities, equity, balance sheets, invento
 
 You need to have some terms. You can learn many of them at work, but having some knowledge can be helpful, and it can also help you understand what others are talking about. -->
 
-## Artifical Intelligence [work in progress]
-- CS50AI
-- Machine Learning Specialization
+<!-- ## Artifical Intelligence
+This section is a work in progress
+<!-- - CS50AI
+- Machine Learning Specialization -->
 
-## Databases
-Recommended resource: SQL Antipatterns
-
+<!-- ## Databases
+This section is a work in progress -->
+<!-- Recommended resource: SQL Antipatterns -->
+<!-- 
 ## Web Development
-Recommended resource: Fullstackopen
+This section is a work in progress
+Recommended resource: Fullstackopen -->
 
+
+## Final Notes
+
+If you have any feedback please do contact me at `ghassen@faidi.tech`.
+
+New sections that are a work in progress:
+- Web Development
+- Databases
+- Artifical Intelligence
 
 
 <!-- ### Project Idea: building a JSON Parser, and using the Visitor Pattern
