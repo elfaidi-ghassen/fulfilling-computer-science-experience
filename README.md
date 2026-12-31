@@ -1,6 +1,7 @@
 ---
 layout: layout.njk
 title: FCSE
+permalink: /index.html
 ---
 # FCSE
 
@@ -154,7 +155,7 @@ We have two recommendations:
 
 ## Learning and Metacognition
 
-<figure class="book-image"><img src="/assets/images/books/mind-for-numbers.png" alt="Cover A Mind for Numbers" width="321"><figcaption></figcaption></figure>
+<figure class="book-image"><img src="assets/images/books/mind-for-numbers.png" alt="Cover A Mind for Numbers" width="321"><figcaption></figcaption></figure>
 
 Learning well itself is a skill worth investing your time in. Imagine that you could improve your learning rate by just 10%; consider the impact that could have over a lifetime!
 Our recommended resource is [Learning How to Learn](https://www.coursera.org/learn/learning-how-to-learn).
@@ -164,7 +165,7 @@ The course is based on the book *A Mind for Numbers*, so you can read it instead
 
 ## Critical Thinking and Reasoning
 
-<figure class="book-image"><img src="/assets/images/books/50-great-myths.png" alt="Cover of 50 Great Myths of Popular Psychology" width="321"><figcaption></figcaption></figure>
+<figure class="book-image"><img src="assets/images/books/50-great-myths.png" alt="Cover of 50 Great Myths of Popular Psychology" width="321"><figcaption></figcaption></figure>
 
 
 - **[50 Great Myths of Popular Psychology](https://www.amazon.co.uk/dp/1405131128?lv=shuf&channelId=415&plpRedirect=mhFallback)**: Using common myths in pop psychology, the book teaches critical thinking and how to evaluate claims. This is one of my favorite books.
@@ -303,7 +304,7 @@ The course teaches the main concepts in computer architecture. It is not compreh
 At some point in your journey, you'll probably notice that you're feeling more comfortable dealing with new abstractions and are no longer irritated when you don't understand how something works. By that point, you've built and used many abstraction layers on your own, so they no longer seem magical.
 
 <!-- leaky abstractions ? -->
-<img src="/assets/images/courses/nand.png" alt="" width="100%"/>
+<img src="assets/images/courses/nand.png" alt="" width="100%"/>
 
 I suggest that you document your journey, either in your blog or in your engineering daybook. We also recommend counting the total number of transistors needed to build your CPU. You can use the fact that a nand gate requires 4 transistors. For example, the final CPU I built had 15912 transistors! I found this experience quite fulfilling. It's really satisfying and you'll feel you can build anything!
 
@@ -346,7 +347,7 @@ For more readings:
 **Resource:** *Operating Systems: Three Easy Pieces* (OSTEP) by Remzi Arpaci-Dusseau and Andrea Arpaci-Dusseau.
 [Book Website](https://pages.cs.wisc.edu/~remzi/OSTEP/), [Lecture Videos.](https://www.youtube.com/playlist?list=PLBZBJbE_rGRV8D7XZ08LK6z-4zPoWzu5H)
 
-<figure class="book-image"><img src="/assets/images/books/ostep.png" alt="Cover of 50 Great Myths of Popular Psychology" width="321"><figcaption></figcaption></figure>
+<figure class="book-image"><img src="assets/images/books/ostep.png" alt="Cover of 50 Great Myths of Popular Psychology" width="321"><figcaption></figcaption></figure>
 
 
 The OS is such a fascinating piece of software. It is very complex and full of engineering wisdom. That is why studying Operating Systems is an extremely important part of CS education.
@@ -394,7 +395,7 @@ Computer networking is one of the most rewarding topics to study in computer sci
 
 I highly recommend *Computer Networking: A Top-Down Approach*. It is one of the best learning experiences I have had in computer science. The book is accompanied by a lot of extra content. The Wireshark labs in particular are a must. I highly recommend that you print the labs and annotate them. It is much more fun! (I actually think a printer is a great investment for learners!)
 
-<figure class="book-image"><img src="/assets/images/books/networks.png" alt="" width="400" height=""><figcaption></figcaption></figure>
+<figure class="book-image"><img src="assets/images/books/networks.png" alt="" width="400" height=""><figcaption></figcaption></figure>
 
 I think the first two chapters alone are more than enough to have a very good understanding of networks. In fact, by chapter 2, if you do the projects, you will have built an HTTP server, SMTP server, UDP ping, and a proxy server from scratch using socket programming. This book has a special place in my heart. When I was reading it I realized I love computer science.
 
@@ -438,7 +439,7 @@ Why the heck do I need this math for? In our curriculum, it's for *Algorithms.*
 We do believe that studying algorithms well can be a very beautiful and rewarding experience, and studying well requires some math skill.
 Calculus is a beautiful subject (though some people's experience with it is unpleasant), linear algebra is awesome and can be helpful when studying machine learning and computer graphics. Probability and statistics are great topics too. But if you have to choose one subset of math with the greatest ROI, it is **Discrete Mathematics**.
 <figure class="book-image">
-    <img src="/assets/images/books/discrete.png" alt="Cover of DM">
+    <img src="assets/images/books/discrete.png" alt="Cover of DM">
     <!-- <figcaption>DM</figcaption> -->
 </figure>
 
@@ -491,7 +492,7 @@ You should not go into an *algorithms course* without programming experience. Pl
 The Pragmatic Programmer.
 
 <figure class="book-image">
-  <img src="/assets/images/books/pragmatic-programmer.jpg" alt="Cover of The Pragmatic Programmer, 20th Anniversary Edition" width="2080" height="2720">
+  <img src="assets/images/books/pragmatic-programmer.jpg" alt="Cover of The Pragmatic Programmer, 20th Anniversary Edition" width="2080" height="2720">
   <figcaption>David Thomas and Andrew Hunt</figcaption>
 </figure>
 
@@ -513,7 +514,7 @@ It can help you with interviews. It can help you when you take courses in other 
 The recommended resource is the book series *Algorithms Illuminated* by Tim Roughgarden.
 There is also a course by Tim on edX and Coursera. It's a great course and worth taking alongside the books.
 
-<img width="100%" src="/assets/images/books/algo.png" alt=""/>
+<img width="100%" src="assets/images/books/algo.png" alt=""/>
 
 But we have a lot of prerequisites! Before starting, you need to take a discrete math course, be comfortable writing and understanding proofs, have some programming experience, and be comfortable writing recursive functions. Knowing something about Big O notation and some graph theory is recommended. Basic knowledge of data structures, including stacks and queues, could also help.
 
@@ -545,7 +546,7 @@ You'll slowly start to pick new commands, it's totally okay to find it overwhelm
 I
 
 <figure class="book-image">
-    <img src="/assets/images/books/hfg.png" alt="Cover of Head First Git">
+    <img src="assets/images/books/hfg.png" alt="Cover of Head First Git">
     <!-- <figcaption>DM</figcaption> -->
 </figure>
 
@@ -558,7 +559,7 @@ I recommend reading *Head First Git*. I love the Head First series, even though 
 The bottom line: if you want to learn how Git works and immediately start working with others and contributing to open source, this is a great option.
 
 <figure class="book-image">
-    <img src="/assets/images/books/power.png" alt="Cover of Unix Power Tools">
+    <img src="assets/images/books/power.png" alt="Cover of Unix Power Tools">
     <!-- <figcaption>DM</figcaption> -->
 </figure>
 
@@ -627,12 +628,12 @@ I also recommend watching documentaries that discuss important ethical and socia
 No matter what you end up doing, being good at communicating is extremely important.
 The FCSE Curriculum takes the view that meaningful communication and connections with others start with inner work.
 
-<figure class="book-image"><img src="/assets/images/books/leadership.png" alt="Cover of Leadership and Self-Deception: Getting Out of the Box" width="321" height="500"><figcaption></figcaption></figure> 
+<figure class="book-image"><img src="assets/images/books/leadership.png" alt="Cover of Leadership and Self-Deception: Getting Out of the Box" width="321" height="500"><figcaption></figcaption></figure> 
 
 - <strong>Leadership and Self Deception, Arbinger Institute</strong>: A story of a man facing challenges at his job and with his family. The book explains how we can sometimes deceive ourselves so much that we don't see that we're the problem. The book explains why the focus on "communication skills" and tips and tricks is useless unless we dig deeper and understand the real problems that hinder our lives and work.
 - <strong>The Myth of Normal, Gabor Maté</strong>: This book also explains how the toxic society we live in and have normalized has made many of us neglect ourselves and lose our authenticity, making us strangers within ourselves. The book describes ways to heal. This can help us understand ourselves better and become more empathetic toward others.
 
-<!-- <figure class="book-image"><img src="/assets/images/books/myth-of-normal.jpg" alt="Cover of The Myth of Normal: Trauma, Illness, and Healing in a Toxic Culture" width="663" height="1000"><figcaption>Gabor Maté with Daniel Maté</figcaption></figure>  -->
+<!-- <figure class="book-image"><img src="assets/images/books/myth-of-normal.jpg" alt="Cover of The Myth of Normal: Trauma, Illness, and Healing in a Toxic Culture" width="663" height="1000"><figcaption>Gabor Maté with Daniel Maté</figcaption></figure>  -->
 
 - **Communicate a lot**: It's important to do the inner work, but it's also important not to shy away from it. It may seem you can just focus on technical aspects and that would be enough. But you need to communicate the stuff you know. Keep practicing and get used to talking in front of others.
 
@@ -646,7 +647,7 @@ The FCSE Curriculum takes the view that meaningful communication and connections
 We recommend that you learn the basics of accounting. It can help you understand financial discussions and the language of business. With these fundamentals, you'll be able to grasp new concepts faster.
 
 <figure class="book-image">
-    <img src="/assets/images/books/accounting.png" alt="Cover of The Accounting Game">
+    <img src="assets/images/books/accounting.png" alt="Cover of The Accounting Game">
     <figcaption></figcaption>
 </figure>
 
