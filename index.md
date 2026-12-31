@@ -41,6 +41,8 @@ title: FSCE Curriculum
 
 I don't recommend thinking of this as a strict roadmap. Instead, think of it as a curated list of resources and tips from someone who loves computer science and wants to share what actually worked for them. I tried my best to explain how I felt *while* learning and the moments things started to click. I think this is what most curriculums like [OSSU](https://cs.ossu.dev/#curriculum) or [Teach Yourself Computer Science](https://teachyourselfcs.com/) miss: The human element.
 
+🚧 NB: Currently in Beta. Some sections are incomplete. Your feedback is welcome!
+
 <!-- add photos of instructors.. -->
 
 <!-- from CS journal...
