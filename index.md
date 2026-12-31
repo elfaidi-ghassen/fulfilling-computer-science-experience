@@ -1,8 +1,15 @@
 ---
 layout: layout.njk
-title: FSCE Curriculum
+title: FCSE
 ---
 # FCSE
+
+I don't recommend thinking of this as a strict roadmap. Instead, think of it as a curated list of resources and tips from someone who loves computer science and wants to share what actually worked for them. I tried my best to explain how I felt *while* learning and the moments things started to click.
+
+I've been following curriculums like [OSSU](https://cs.ossu.dev/#curriculum) or [Teach Yourself Computer Science](https://teachyourselfcs.com/). My goal with FCSE is complement such courses and show students what lays ahead.
+
+🚧 NB: Some sections are incomplete. Your feedback is welcome!
+
 ## Table of Contents
 
 - [FCSE](#fcse)
@@ -39,9 +46,6 @@ title: FSCE Curriculum
   - [Final Notes](#final-notes)
 
 
-I don't recommend thinking of this as a strict roadmap. Instead, think of it as a curated list of resources and tips from someone who loves computer science and wants to share what actually worked for them. I tried my best to explain how I felt *while* learning and the moments things started to click. I think this is what most curricula, like [OSSU](https://cs.ossu.dev/#curriculum) or [Teach Yourself Computer Science](https://teachyourselfcs.com/), miss: the human element.
-
-🚧 NB: Currently in Beta. Some sections are incomplete. Your feedback is welcome!
 
 <!-- add photos of instructors.. -->
 
