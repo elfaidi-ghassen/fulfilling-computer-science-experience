@@ -9,7 +9,7 @@ title: FCSE
 
 I don't recommend thinking of this as a strict roadmap. Instead, think of it as a curated list of resources and tips from someone who loves computer science and wants to share what actually worked for them. I tried my best to explain how I felt *while* learning and the moments things started to click.
 
-I've been following curriculums like [OSSU](https://cs.ossu.dev/#curriculum) or [Teach Yourself Computer Science](https://teachyourselfcs.com/). My goal with FCSE is complement such courses and show students what lays ahead.
+I've been following curricula like [OSSU](https://cs.ossu.dev/#curriculum) or [Teach Yourself Computer Science](https://teachyourselfcs.com/). My goal with FCSE is to complement those courses and show students what lies ahead.
 
 🚧 NB: Some sections are incomplete. Your feedback is welcome!
 
@@ -76,7 +76,7 @@ UML Distilled -->
 <!-- 
 ## Summary...
 
-This is a very opinioned CS curriculum.
+This is a very opinionated CS curriculum.
 core values
 - learning isn't always fun
 - importance of language and attention to linguistic nuance
@@ -155,11 +155,11 @@ We have two recommendations:
 
 <!-- - (?) The Elements of Style. It's not clear whether this books should be recommended or not. -->
 
-<!-- > we recommmend reading a technical book every month. -->
+<!-- > we recommend reading a technical book every month. -->
 
 ## Learning and Metacognition
 
-<figure class="book-image"><img src="/assets/images/books/mind-for-numbers.png" alt="Cover A Mind for Numbers" width="321"><figcaption></figcaption></figure>
+<figure class="book-image"><img src="/assets/images/books/mind-for-numbers.png" alt="Cover of A Mind for Numbers" width="321"><figcaption></figcaption></figure>
 
 Learning well itself is a skill worth investing your time in. Imagine that you could improve your learning rate by just 10%; consider the impact that could have over a lifetime!
 Our recommended resource is [Learning How to Learn](https://www.coursera.org/learn/learning-how-to-learn).
@@ -189,14 +189,14 @@ This course attempts to teach students how to think and solve problems like expe
 
 But allow me to go off on a tangent: when we tell a beginner, "you should think like a programmer" or "focus on problem-solving and critical thinking, not syntax," we're not helping them! It sounds like good advice, but it's not useful. I still remember how it feels to hear such advice, and it's very frustrating.
 
-I didn't realize how important it was immediately. I used to hear that "you should learn functional programming because it will change the way you think about programming" and so on, but I never found someone explains how that works. If you feel the same, then I hope that after taking this course you'll have some realizations. Yeah, functional programming - and especially this course - might rewire your brain forever!
+I didn't realize how important it was immediately. I used to hear that "you should learn functional programming because it will change the way you think about programming" and so on, but I never found someone who explained how that works. If you feel the same, then I hope that after taking this course you'll have some realizations. Yeah, functional programming, and especially this course, might rewire your brain forever!
 
-Studying FP also helps students internalize very fundamental concepts like what *evaluation* is about and what are *values* and *expressions*.
+Studying FP also helps students internalize fundamental concepts such as what *evaluation* is about and what *values* and *expressions* are.
 
 Functional programming also teaches you how to see everything as a function. Combined with the previous point about evaluation, it completely changed my perspective on many things.
 
 
-Here's an example: when I was learning about promises in JavaScript, a very challenging concept. I would see code like this:
+Here's an example: when I was learning about promises in JavaScript, a very challenging concept, I would see code like this:
 ```
 let p = fetch(URL).then(f1).then(f2);
 ```
@@ -210,7 +210,7 @@ let p = dot(dot(fetch(URL), then(f1)), then(f2))
 
 I kept asking myself: what does fetch(URL) evaluate to? And what happens when I call then(f1) on whatever that evaluates to, and so on? After some time, and thanks to some good resources, it clicked. Once I understood how things evaluate, everything made sense and became really simple. I was even able to write [my own version](https://gist.github.com/elfaidi-ghassen/afcbe60ca9039d74be93d568c01bc19e) of `Promise.all`, which is considered a fairly advanced promise challenge.
 
-A year after taking SPD, I noticed that it had even changed the way I see math. For example, when I studied linear programming problems in mathematical optimization, or when I was faced with a homework problem or an exam, I found myself spending time trying to understand the shape of the data (a key idea in SPD).
+A year after taking SPD, I noticed that it had even changed the way I see math. For example, when I studied linear programming problems in mathematical optimization or when I faced a homework problem or an exam, I found myself spending time trying to understand the shape of the data (a key idea in SPD).
 
 Here's a very simple example: let's say we have a graph G=(V, E). I start to think, what do V and E evaluate to? I see it as `G=({1, 2, 3, 4}, {{1, 2}, {2, 3}})`. When someone introduces a new symbol, I immediately try to reason about its *shape*: its data representation.
 
@@ -220,20 +220,20 @@ And then writing the following seems obvious:
 
 Understanding the shape of data actually helps in problem solving.
 
-I also believe my math skills in general improved a bit thanks to that course. I remember I was stuck in a problem in a probability exam, it was hard, then I started making examples (another key concept in SPD), imagining the "data", the shape of input, and suddenly it clicked - at that moment SPD immediately crossed my mind and I felt so happy.
+I also believe my math skills in general improved a bit thanks to that course. I remember being stuck on a problem in a probability exam. It was hard, and then I started making examples (another key concept in SPD), imagining the "data," the shape of the input, and suddenly it clicked. At that moment, SPD immediately crossed my mind, and I felt so happy.
 
 Finally, at the very least, I think studying that course will help you get the most out of Dan Grossman's *Programming Languages* course, which is by far one of the best and most useful courses I have ever taken.
 
 Gregor Kiczales isn't the kind of professor who says, "this course will change how you think forever"; it seems he is way too nice! He's not a marketing guy. But you should trust the teacher: learning is a relationship, and you're not "self-taught." If you can't trust the teacher and the material, it's harder to learn well.
 
-I still remember when I was taking this course in the summer of first year at university, I would see some of my friends and classmates studying React and talking about fancy new technologies. Honestly it was painful and sometimes I'd feel I'm wasting my time. I think I could have learned even more, or at the very least, had more fun while learning, if I trusted the material more.
+I still remember taking this course during the summer of my first year at university. I would see some of my friends and classmates studying React and talking about fancy new technologies. Honestly, it was painful, and sometimes I felt I was wasting my time. I think I could have learned even more, or at the very least, had more fun while learning, if I had trusted the material more.
 
 ### Programming Languages: Part A, B and C
 > "but if you have big ideas, you have to use big words to express them, haven't you?" - Anne of Green Gables
 
 This course will take the foundation and intuitions you built in Systematic Program Design and offer you a mesmerizing experience through the realm of programming languages. This is probably the most useful programming course out there. Dan Grossman is such a great teacher, his love for programming and programming languages is contagious!
 
-The course uses three languages ML, Racket and Ruby to teach so many important ideas and concepts in programming languages. By the end of the course you'd start to see programming languages very differently.
+The course uses three languages: ML, Racket, and Ruby, to teach many important ideas and concepts in programming languages. By the end of the course, you'll start to see programming languages very differently.
 
 The course starts off with some really important definitions, such as what an expression or a value is.
 
@@ -247,7 +247,7 @@ Basically, a binding is a mapping (which is also a very useful term in CS and ma
 
 For example, when you define a function, you're also creating a binding. The same applies when you import a function in Python, for instance, `from math import sqrt`. That statement creates a binding; that is, it maps the name `sqrt` to the function object.
 
-This will become even clearer when the concept of environment is explained. (It's often called "context" instead in the JavaScript world)
+This will become even clearer when the concept of an environment is explained. (It's often called "context" instead in the JavaScript world.)
 
 One benefit of the course is that it helps you build a powerful vocabulary of terms and concepts for discussing programming languages and programming problems with high precision. I felt like a more mature programmer after the course. For instance, I wrote this [question](https://stackoverflow.com/questions/79537353/how-does-the-left-hand-side-lhs-of-an-assignment-evaluate-in-c) on Stack Overflow to discuss a problem I encountered while trying to understand how pointers evaluate in C (I used to think C was a normal language :D). I used to be unable to articulate my thoughts about programs like that!
 
@@ -264,7 +264,7 @@ A final note: unlike what the course suggests, I actually recommend studying OOP
 > "The art of teaching is making learning seem worth the effort, even when it's difficult."
 
 
-I really believe improving one's teaching skill is a great idea because we're all teachers in a way or another, be it at work explaining something to a colleagues or at home understanding why your children are stuggling at something.
+I really believe improving one's teaching skills is a great idea because we're all teachers in one way or another, whether at work explaining something to colleagues or at home understanding why our children are struggling with something.
 
 In Uncommon Sense Teaching, an engineer, a neuroscientist, and a teacher teamed up to create one of the coolest learning experiences I've ever had the pleasure of seeing.
 
@@ -294,7 +294,7 @@ Finally, the recommended resource for learning design patterns is ***Head First 
 
 It's important to deeply understand why and how each pattern can help make your software *easier to change*. That's why patterns matter.
 
-If you've taken Dan's Programming Languages course, you already have a very good understanding of this idea: FP vs OOP and how each paradigm can help make software easier and harder to maintain.
+If you've taken Dan's Programming Languages course, you already have a very good understanding of this idea: FP versus OOP and how each paradigm can make software easier or harder to maintain.
 
 
 ## Computer Architecture
@@ -310,7 +310,7 @@ At some point in your journey, you'll probably notice that you're feeling more c
 <!-- leaky abstractions ? -->
 <img src="/assets/images/courses/nand.png" alt="" width="100%"/>
 
-I suggest that you document your journey, either in your blog or in your engineering daybook. We also recommend counting the total number of transistors needed to build your CPU. You can use the fact that a nand gate requires 4 transistors. For example, the final CPU I built had 15912 transistors! I found this experience quite fulfilling. It's really satisfying and you'll feel you can build anything!
+I suggest that you document your journey, either in your blog or in your engineering daybook. We also recommend counting the total number of transistors needed to build your CPU. You can use the fact that a NAND gate requires 4 transistors. For example, the final CPU I built had 15,912 transistors! I found this experience quite fulfilling. It's really satisfying, and you'll feel you can build anything!
 
 
 ### Powers of 2
@@ -395,7 +395,7 @@ Overall, OSTEP does an amazing job at building intuitions and making intimidatin
 
 ## Computer Networking
 
-Studying computer networks is instantly rewardings: you start to understand those networking jargon you keep hearing everywhere. At some point it'll be hard to imagine life before you learned those concepts and terms.
+Studying computer networks is instantly rewarding: you start to understand the networking jargon you keep hearing everywhere. At some point, it'll be hard to imagine life before you learned those concepts and terms.
 
 I recommend *[Computer Networking: A Top-Down Approach](https://gaia.cs.umass.edu/kurose_ross/)*. If you prefer videos you can also find [video lectures](https://gaia.cs.umass.edu/kurose_ross/lectures.php) by Jim Kurose, one of the authors of the book.
 
@@ -410,25 +410,24 @@ I recommend *[Computer Networking: A Top-Down Approach](https://gaia.cs.umass.ed
 
 The first two chapters *alone* are more than enough to reach a pretty good understanding of networks, that's enough for most software developers. In fact, by the end of chapter 2, if you do the **projects**, you will have built an *HTTP server*, *SMTP server*, *UDP ping*, and a *proxy server* from scratch.
 
-The third chapter is about the transport layer and goes into details about the principles of reliable data transfer. Chapters 4 and 5 focurs on the network layer. You'll learn all about the IP addresses, how routers work, the even the algorithms behind routing (turns out Dijkstra's and Bellman's algorithms are actually used in practice!)
-In chapter six you'll study the link layer and ethernet. At this point you understand everything that happens when type `google.com` in the browser and hit enter. This is a great achievement in your career.
+The third chapter is about the transport layer and goes into detail about the principles of reliable data transfer. Chapters 4 and 5 focus on the network layer. You'll learn all about IP addresses, how routers work, and even the algorithms behind routing (it turns out Dijkstra's and Bellman's algorithms are actually used in practice!)
+In chapter six, you'll study the link layer and Ethernet. At this point, you understand everything that happens when you type `google.com` in the browser and hit Enter. This is a great achievement in your career.
 
-Chapter 7 is all about *wireless networks*. A very interesting and useful topic, at the end of the chapter you'll have a solid understand of how WiFi works, understanding how access points (APs) works will help you understand how large wireless networks (e.g. in universities and coffee shops) work. There is also a cool section about the concept of *mobility*, what happens when you switch from AP to another? How is the connection preserved?
+Chapter 7 is all about *wireless networks*, a very interesting and useful topic. At the end of the chapter, you'll have a solid understanding of how WiFi works. Understanding how access points (APs) work will help you understand how large wireless networks (e.g., in universities and coffee shops) work. There is also a cool section about the concept of *mobility*: what happens when you switch from one AP to another? How is the connection preserved?
 
-Chapter 8 is about security in computer networks. A very important topic. The book starts by explaining the principles of cryptography, discussing topics like symmetric/asymmetric encrtpyion, hash functions, signatures. The goes to explain how they're used in computer networks: securing emails, PGP, TLS, and much more.
+Chapter 8 is about security in computer networks, a very important topic. The book starts by explaining the principles of cryptography, discussing topics like symmetric/asymmetric encryption, hash functions, and signatures. It then explains how they're used in computer networks: securing emails, PGP, TLS, and much more.
 
 
 ### Projects
-- Search "OSI model" and understand what's it about.
 
 #### Multithreaded HTTP Server
 - Building an HTTP server can teach you a lot about how the web works. I found the experience very helpful later on when I studied web development.
-- Start with a very simple server, just receives the request and print it. Send requests to your server from the a browser and study the received string.
-- After that, try to turn that request into a data structure, e.g. an dictionary or object. A process we call *parsing*, turning a string into a structure in memory. Organize parsing into its own module. Then work on the response side.
+- Start with a very simple server that just receives the request and prints it. Send requests to your server from a browser and study the received string.
+- After that, try to turn that request into a data structure, e.g., a dictionary or object. This process is called *parsing*: turning a string into a structure in memory. Organize parsing into its own module. Then work on the response side.
 - Using a browser, try requesting an HTML file that has a link to CSS file. Observe what happens. How many requests did the browser make? You can start the browser's *devtools* using F12 and observe the *network tab*. It's a great learning and debugging tool.
-- Try to implement *gzip compression* to reduce trafic.
+- Try to implement *gzip compression* to reduce traffic.
 - Implement logging, write information about each request in a log text file.
-- *Separate the configuration from the code*. This is a good practice in software development, there are many benefits to this. You can read Pragmatic Programmer, on Chapter 5, Topic 32, for more details on the advantages of this approach. You can use JSON, XML or you like for configuration.
+- *Separate the configuration from the code*. This is a good practice in software development, and there are many benefits to it. You can read The Pragmatic Programmer, Chapter 5, Topic 32, for more details on the advantages of this approach. You can use JSON, XML, or whatever you prefer for configuration.
 
 ```json
 {
@@ -441,17 +440,17 @@ Chapter 8 is about security in computer networks. A very important topic. The bo
 }
 ```
 
-- One main advantage is the ability to change the server's configuration without having to restart the server. One approach is to use *singals* to make the running process execute code in certain events.
+- One main advantage is the ability to change the server's configuration without having to restart the server. One approach is to use *signals* to make the running process execute code for certain events.
 - Implement this API:
 ```
 myserver serve
 myserver reload
 ```
-- Implement *graceful shutdown*: when you `Ctrl-C` to kill the server, it will first finish serving the current requests then librate resources.
+- Implement *graceful shutdown*: when you use `Ctrl-C` to stop the server, it will first finish serving the current requests, then release resources.
 
 ```
 $ server.py
-server is running on pore 8080...
+server is running on port 8080...
 ^C
 shutting down gracefully...
 please wait...
@@ -461,9 +460,9 @@ the server is down.
 
 - Challenge: Add *multithreading* to your server using a *threadpool*. 
 - Advanced: If you've read OSTEP, try to implement the thread pool pattern on your own.
-- Advanced: trying using different concurrency models, for instance try using an event loop wihth `asyncio`.
+- Advanced: try using different concurrency models, for instance, an event loop with `asyncio`.
 - Reading: [Architecture of Open Source Applications, Nginx](https://aosabook.org/en/v2/nginx.html)
-- Challenge: allow your server to server multiple websites at the same time. Each website's files should be stored in a separate folder. Here is a proposed configuration format. You can edit the `/etc/hosts` file to point the domain "blog.com" or "blog.test" to localhost. Now you can use it in the browser. You server should distinguish from where to server based on the `Host` field that the browser adds to the request
+- Challenge: allow your server to serve multiple websites at the same time. Each website's files should be stored in a separate folder. Here is a proposed configuration format. You can edit the `/etc/hosts` file to point the domain "blog.com" or "blog.test" to localhost. Now you can use it in the browser. Your server should distinguish which website to serve based on the `Host` field that the browser adds to the request.
 
 ```json
 {
@@ -489,6 +488,7 @@ the server is down.
 <!-- #### SMTP Client -->
 
 ### Further Recommendations
+<!-- - Search "OSI model" and understand what's it about. -->
 
 
 
@@ -514,7 +514,7 @@ Also, at some point later it might be worth getting a VPS (basically a server yo
 <!-- ## Teaching -->
 <!-- We th -->
 <!-- (work in progress) -->
-<!-- - How to Lie with Statiscifs -->
+<!-- - How to Lie with Statistics -->
 <!-- - When you quote someone, make sure you quote them as accurately as possible. Don't make up quotes. It builds trust. -->
 <!-- - Learn the basics of scientific writing, and learn how to read a scientific paper. -->
   <!-- - The use of em dashes and semi-colons is not necessarily a sign of AI writing. Writers have been using them for ages. -->
@@ -528,7 +528,7 @@ Also, at some point later it might be worth getting a VPS (basically a server yo
 ## Mathematics
 (this section is under review)
 
-Why the heck do I need this math for? In our curriculum, it's for *Algorithms.*
+Why the heck do I need this math for? In our curriculum, it's for *Algorithms*.
 We do believe that studying algorithms well can be a very beautiful and rewarding experience, and studying well requires some math skill.
 Calculus is a beautiful subject (though some people's experience with it is unpleasant), linear algebra is awesome and can be helpful when studying machine learning and computer graphics. Probability and statistics are great topics too. But if you have to choose one subset of math with the greatest ROI, it is **Discrete Mathematics**.
 <figure class="book-image">
@@ -556,7 +556,7 @@ The next areas of interest are chapters 6 and 9. Working knowledge of set theory
 #todo diagram showing the chapter dependencies
 #solutions link
 
-It may be worth noting that what you study won't just help you with algorithms; you'll use it in other places too! For example, if you take CS50 AI, you'll build an AI to solve the Knights and Knaves puzzle that appears in the book. You can even use this knowledge of deductive inference to build an AI for playing Minesweeper!
+It may be worth noting that what you study won't just help you with algorithms; you'll use it in other areas too! For example, if you take CS50 AI, you'll build an AI to solve the Knights and Knaves puzzle that appears in the book. You can even use this knowledge of deductive inference to build an AI for playing Minesweeper!
 
 ### FAQ
 - what about calculus? isn't it important?
@@ -611,18 +611,18 @@ There is also a course by Tim on edX and Coursera. It's a great course and worth
 
 But we have a lot of prerequisites! Before starting, you need to take a discrete math course, be comfortable writing and understanding proofs, have some programming experience, and be comfortable writing recursive functions. Knowing something about Big O notation and some graph theory is recommended. Basic knowledge of data structures, including stacks and queues, could also help.
 
-All this is needed because the material you're going to study is *hardcore*. This is serious computer science, and trust me, you're going to love it. Just be patient and take it slow.
+All of this is needed because the material you're going to study is *hardcore*. This is serious computer science, and trust me, you're going to love it. Just be patient and take it slow.
 
 The reason for taking this course is not to become a better programmer, though it will certainly help (for example, through data structures)
-But what makes this course worthwhile is that you'll see so many *beautiful* algorithms. You'll learn about *the greatest hits in computer science*, as Tim calls them. More importantly, you'll learn how to *prove the correctness* of those algorithms. You'll have fireworks in your brain whenever you finally understand *why* an algorithm is correct. You've got to experience this feeling.
+What makes this course worthwhile is that you'll see so many *beautiful* algorithms. You'll learn about *the greatest hits in computer science*, as Tim calls them. More importantly, you'll learn how to *prove the correctness* of those algorithms. You'll have fireworks in your brain whenever you finally understand *why* an algorithm is correct. You've got to experience this feeling.
 
 The book's coverage of data structures is particularly beautiful; it doesn't focus on implementation details. Tim is very rigorous, but he's *down-to-earth* and will teach you how to use data structures effectively to solve real problems. I still remember how happy I felt when I finally understood that a binary search tree is actually useful. I used to think it was only for LeetCode problems! You'll also learn about heaps (also known as priority queues), and one of my favorite data structures of all time: Bloom filters, which are like hash maps... except sometimes they don't work correctly... well, I won't spoil it for you!
 
 
 ## CS Tools
-<!-- ### Mastering Git and Github (work in progress) -->
+<!-- ### Mastering Git and GitHub (work in progress) -->
 ### The Missing Semester Course
-Three MIT graduates: Anish, Jon, and Jose, teamed up to create what they consider The Missing Semester of Your CS Education. They teach how to use the terminal really well, SSH, using AI agents, version control fundamentals, debugging and profiling, Vim, docker and CI/CD basics and much more.
+Three MIT graduates, Anish, Jon, and Jose, teamed up to create what they consider The Missing Semester of Your CS Education. They teach how to use the terminal effectively, along with SSH, AI agents, version control fundamentals, debugging and profiling, Vim, Docker, CI/CD basics, and much more.
 I have no idea how they managed to compress so much knowledge into such short lectures. They did an excellent job.
 
 Many CS students I've seen really hated the command line and found it slow and clunky. I don't blame them, I felt like that before because I simply never saw an actual *workflow*. We need to reduce the friction and help ourselves start loving the terminal.
@@ -647,7 +647,7 @@ I
 ### Head First Git
 I believe mastering *git* is one of the most instantly rewarding skills.
 
-I recommend reading *Head First Git*. I love the Head First series, even though it's full of silly drawings that I don't really care for. The content itself is often superb! Head First Git contains some of the best explanations and analogies for Git I've ever seen. The book focuses on git's data model, branching, conflicts and fixing mistakes, collaborating with others using different branches, and even how to collaborate within the same branch, It also covers some of best practices and also has a pretty good coverage Github - although it's not the main focus of the book. After reading the book I was able to carry out what I like call "git surgery", moving commits around and fixing disasters.
+I recommend reading *Head First Git*. I love the Head First series, even though it's full of silly drawings that I don't really care for. The content itself is often superb! *Head First Git* contains some of the best explanations and analogies for Git I've ever seen. The book focuses on Git's data model, branching, conflicts, fixing mistakes, collaborating with others using different branches, and even collaborating within the same branch. It also covers some best practices and has pretty good coverage of GitHub, although GitHub isn't the main focus of the book. After reading the book, I was able to carry out what I like to call "Git surgery": moving commits around and fixing disasters.
 
 The bottom line: if you want to learn how Git works and immediately start working with others and contributing to open source, this is a great option.
 
@@ -657,14 +657,14 @@ The bottom line: if you want to learn how Git works and immediately start workin
 </figure>
 
 ### Unix Power Tools
-We recommend that you build this simple habit, every day spend a couple of minutes read a page or two of this book. It's full of command line concepts, history, tips and tricks. You won't get bored.
+We recommend building this simple habit: every day, spend a couple of minutes reading a page or two of this book. It's full of command-line concepts, history, tips, and tricks. You won't get bored.
 
 
 
 <!-- - Practical Vim -->
 
 <!-- 
-- Mastering Git and Github / Head First Git
+- Mastering Git and GitHub / Head First Git
   - after that you should start using git within a team / understand the more advanced topics
   - I think there was some idea the book didn't explain, the idea of the "inverted merge" ?
   - when you work with a team / maybe not all of them know git / define the workflow / I also recommend defining a step by step guide.
@@ -679,11 +679,11 @@ We recommend that you build this simple habit, every day spend a couple of minut
   - read a couple of pages every day
 - learn how to use a man page
   - using n and N, u and d
-- learn SSH well, how to set up kesy
+- learn SSH well, how to set up keys
 - learn `curl`, seriously, it's pretty cool
 - learn grep, sed, awk / Pragmatic Programmer recommends so.
 - absolutely learn tmux
-- I highly recommend that you manage a server.... if you have an old laptop or computer, you can turn it into a server, just install Ububto Server and you'll all set. You can set up a cloudflare tunnel to access it from anywhere. -->
+- I highly recommend that you manage a server. If you have an old laptop or computer, you can turn it into a server by just installing Ubuntu Server, and you'll be all set. You can set up a Cloudflare tunnel to access it from anywhere. -->
 
 
 ## CS Ethics
@@ -691,15 +691,15 @@ We recommend that you build this simple habit, every day spend a couple of minut
 > "**Engineering is all about making the world worse so that engineers can find work making it better**" - A. Abderahim, language engineer (half-joking)
 
 You may be thinking, "why does a computer science degree involve taking an ethics class?", and you'd be right to ask that.
-Educators often claim that ethics is essential for STEM, because it helps students *think more critically* about ethical issues. This is why they like to teach this stuff. The experience often fully depends on the kind of instructor you'll have. If the instructor has deep knowledge and a work experience you can learn from their life experiences. But sometimes such classes a waste of time. Just a watered-down philosophy class.
+Educators often claim that ethics is essential for STEM because it helps students *think more critically* about ethical issues. This is why they like to teach this subject. The experience often depends entirely on the kind of instructor you'll have. If the instructor has deep knowledge and relevant work experience, you can learn from their life experiences. But sometimes such classes are a waste of time; a watered-down philosophy class.
 Often, you'll find ethics courses noting that *ethics is not an afterthought, but an essential part of engineering*.
-Yet ethics is often *taught in afterthough*, it's not an essential part of the program. It's often a very unfulfilling experience.
+Yet ethics is often *taught as an afterthought*; it's not an essential part of the program. It's often a very unfulfilling experience.
 I also question whether teaching a STEM ethics course can actually help engineers become better human beings and do the right thing. Sometimes well-meaning programs simply fail. Here are some good resources about this topic:
 - Pathological Altruism, Barbara Oakley: explores how well-intentioned efforts can worsen a situation.
 - Why Doesn't Diversity Training Work? The Challenge for Industry and Academia, Anthropology Now 10, issue 2.
  
 
-The FSCE curriculum does not say that studying CS ethics is useless. In fact, there are two things that all learners could gain from such material:
+The FCSE curriculum does not say that studying CS ethics is useless. In fact, there are two things that all learners could gain from such material:
 - **Stories**: In algorithms courses, Tim Roughgarden, the instructor, often says he's going to teach you *computer science's greatest hits*. The same idea applies here, except we'll learn this field's dark side. It's harder to understand how we got here without good knowledge of history. We need to study what happened in the past to understand the present.
 - **Vocabulary**: There are many terms and concepts that one could learn from such material that are good to know.
 
