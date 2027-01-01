@@ -32,7 +32,9 @@ I've been following curriculums like [OSSU](https://cs.ossu.dev/#curriculum) or 
     - [Concurrency](#concurrency)
     - [Persistence](#persistence)
   - [Computer Networking](#computer-networking)
-    - [Some Tips](#some-tips)
+    - [Projects](#projects)
+      - [Multithreaded HTTP Server](#multithreaded-http-server)
+    - [Further Recommendations](#further-recommendations)
   - [Mathematics](#mathematics)
     - [FAQ](#faq)
   - [Algorithms and Data Structures](#algorithms-and-data-structures)
@@ -390,24 +392,113 @@ Overall, OSTEP does an amazing job at building intuitions and making intimidatin
 
 ## Computer Networking
 
-Computer networking is one of the most rewarding topics to study in computer science. You get the benefits instantly! You suddenly start to understand those networking terms you hear everywhere. It is almost hard for me now to remember life before I knew those terms and concepts.
+Studying computer networks is instantly rewardings: you start to understand those networking jargon you keep hearing everywhere. At some point it'll be hard to imagine life before you learned those concepts and terms.
 
-I highly recommend *Computer Networking: A Top-Down Approach*. It is one of the best learning experiences I have had in computer science. The book is accompanied by a lot of extra content. The Wireshark labs in particular are a must. I highly recommend that you print the labs and annotate them. It is much more fun! (I actually think a printer is a great investment for learners!)
+I recommend *[Computer Networking: A Top-Down Approach](https://gaia.cs.umass.edu/kurose_ross/)*. If you prefer videos you can also find [video lectures](https://gaia.cs.umass.edu/kurose_ross/lectures.php) by Jim Kurose, one of the authors of the book.
 
-<figure class="book-image"><img src="/assets/images/books/networks.png" alt="" width="400" height=""><figcaption></figcaption></figure>
+ The book is accompanied by a lot of extra content available for free on the [course website](https://gaia.cs.umass.edu/kurose_ross/index.php). **The Wireshark labs** are amazing and worth doing. I *highly* recommend printing the labs and packet traces, then annotate them and take notes. That would make the experience much more fun and memorable.
 
-I think the first two chapters alone are more than enough to have a very good understanding of networks. In fact, by chapter 2, if you do the projects, you will have built an HTTP server, SMTP server, UDP ping, and a proxy server from scratch using socket programming. This book has a special place in my heart. When I was reading it I realized I love computer science.
+  <!-- (In general, I think a printer is a great investment for learners!) -->
 
-Here are some things you will learn:
+<figure class="book-image">
+  <img src="/assets/images/books/networks.png" alt="" width="400" height="">
+  <figcaption></figcaption>
+</figure>
+
+The first two chapters *alone* are more than enough to reach a pretty good understanding of networks, that's enough for most software developers. In fact, by the end of chapter 2, if you do the **projects**, you will have built an *HTTP server*, *SMTP server*, *UDP ping*, and a *proxy server* from scratch.
+
+The third chapter is about the transport layer and goes into details about the principles of reliable data transfer. Chapters 4 and 5 focurs on the network layer. You'll learn all about the IP addresses, how routers work, the even the algorithms behind routing (turns out Dijkstra's and Bellman's algorithms are actually used in practice!)
+In chapter six you'll study the link layer and ethernet. At this point you understand everything that happens when type `google.com` in the browser and hit enter. This is a great achievement in your career.
+
+Chapter 7 is all about *wireless networks*. A very interesting and useful topic, at the end of the chapter you'll have a solid understand of how WiFi works, understanding how access points (APs) works will help you understand how large wireless networks (e.g. in universities and coffee shops) work. There is also a cool section about the concept of *mobility*, what happens when you switch from AP to another? How is the connection preserved?
+
+Chapter 8 is about security in computer networks. A very important topic. The book starts by explaining the principles of cryptography, discussing topics like symmetric/asymmetric encrtpyion, hash functions, signatures. The goes to explain how they're used in computer networks: securing emails, PGP, TLS, and much more.
+
+
+### Projects
+- Search "OSI model" and understand what's it about.
+
+#### Multithreaded HTTP Server
+- Building an HTTP server can teach you a lot about how the web works. I found the experience very helpful later on when I studied web development.
+- Start with a very simple server, just receives the request and print it. Send requests to your server from the a browser and study the received string.
+- After that, try to turn that request into a data structure, e.g. an dictionary or object. A process we call *parsing*, turning a string into a structure in memory. Organize parsing into its own module. Then work on the response side.
+- Using a browser, try requesting an HTML file that has a link to CSS file. Observe what happens. How many requests did the browser make? You can start the browser's *devtools* using F12 and observe the *network tab*. It's a great learning and debugging tool.
+- Try to implement *gzip compression* to reduce trafic.
+- Implement logging, write information about each request in a log text file.
+- *Separate the configuration from the code*. This is a good practice in software development, there are many benefits to this. You can read Pragmatic Programmer, on Chapter 5, Topic 32, for more details on the advantages of this approach. You can use JSON, XML or you like for configuration.
+
+```json
+{
+  "port": 8080,
+  "root": "C:/user/pc/mywebsite",
+  "gzip": true,
+  "index": "index.html",
+  "log_file": "C:/user/pc/logs/http.log",
+  ...
+}
+```
+
+- One main advantage is the ability to change the server's configuration without having to restart the server. One approach is to use *singals* to make the running process execute code in certain events.
+- Implement this API:
+```
+myserver serve
+myserver reload
+```
+- Implement *graceful shutdown*: when you `Ctrl-C` to kill the server, it will first finish serving the current requests then librate resources.
+
+```
+$ server.py
+server is running on pore 8080...
+^C
+shutting down gracefully...
+please wait...
+the server is down.
+
+```
+
+- Challenge: Add *multithreading* to your server using a *threadpool*. 
+- Advanced: If you've read OSTEP, try to implement the thread pool pattern on your own.
+- Advanced: trying using different concurrency models, for instance try using an event loop wihth `asyncio`.
+- Reading: [Architecture of Open Source Applications, Nginx](https://aosabook.org/en/v2/nginx.html)
+- Challenge: allow your server to server multiple websites at the same time. Each website's files should be stored in a separate folder. Here is a proposed configuration format. You can edit the `/etc/hosts` file to point the domain "blog.local" to localhost. Now you can use it in the browser. You server should distinguish from where to server based on the `Host` field that the browser adds to the request
+
+```json
+{
+  "port": 8080,
+  "root": "C:/user/pc/mywebsite",
+  "gzip": true,
+  "index": "index.html",
+  "log_file": "C:/user/pc/logs/http.log",
+  "servers": {
+    "myblog": {
+      "host": "blog.local",
+      "path": "C:/user/pc/blog"
+    },
+    "shop": {
+      "host": "www.shop.local",
+      "path": "C:/user/pc/shop"
+    }
+  }
+}
+```
+
+ 
+<!-- #### SMTP Client -->
+
+### Further Recommendations
+
+
+
+<!-- Here are some things you will learn:
 
 *   When you type google.com and press enter, you will know exactly what happens behind the scenes.
 *   You will understand those terms you keep hearing everywhere: Router, MAC, IP, DNS, etc.
 *   You will deeply understand what a server is. You will even implement your own servers and understand what it means for an application to be on the internet.
 *   You will understand what the internet is and how it works.
 *   You will learn about protocols and realize they are just a bunch of standardized text files (called RFCs), and that people implement them (e.g. a browser implements the HTTP protocol).
-*   It is very useful to have some idea about how wireless networks work because they are everywhere! Especially WiFi. The book covers it well.
+*   It is very useful to have some idea about how wireless networks work because they are everywhere! Especially WiFi. The book covers it well. -->
 
-### Some Tips
+<!-- ### Some Tips
 
 When you read the DNS section in chapter 2, buy a domain name from a registrar (e.g., Namecheap). It is around $10 per year, but what you learn will stick with you forever! If you are a student, try getting a domain from the GitHub Student Developer Pack for free.
 
@@ -415,7 +506,7 @@ For instance, you can host a static website on GitHub Pages or Cloudflare Pages 
 
 Remember, if you buy a domain like `yourname.com`, you can add as many prefixes as you want. You can create subdomains like `blog.yourname.com` or basically `ANYTHING.yourname.com`, and even an email address like `pm@yourname.com`.
 
-Also, at some point later it might be worth getting a VPS (basically a server you can SSH into) where you can practice even more. [Landchad](https://landchad.net/) is a nice little resource that explains how to do it and the basics of managing a VPS and hosting whatever you want.
+Also, at some point later it might be worth getting a VPS (basically a server you can SSH into) where you can practice even more. [Landchad](https://landchad.net/) is a nice little resource that explains how to do it and the basics of managing a VPS and hosting whatever you want. -->
 
 <!-- ## Teaching -->
 <!-- We th -->
