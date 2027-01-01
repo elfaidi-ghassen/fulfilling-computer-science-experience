@@ -7,7 +7,7 @@ title: FCSE
 
 
 
-I don't recommend thinking of this as a strict roadmap. Instead, think of it as a curated list of resources and tips from someone who loves computer science and wants to share what actually worked for them.
+This is not a strict roadmap. Instead, think of it as a curated list of resources and tips from someone who loves computer science and wants to share what actually worked for them.
 
 I've been following curricula like [OSSU](https://cs.ossu.dev/#curriculum) or [Teach Yourself Computer Science](https://teachyourselfcs.com/). My goal with FCSE is to complement those resources and show students what lies ahead and *how it feels to learn CS*.
 

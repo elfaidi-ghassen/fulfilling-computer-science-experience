@@ -88,8 +88,9 @@ li + li {
   margin-top: 0.3rem;
 }
 
-a {
-  color: var(--accent);
+a,
+a:visited {
+  color: var(--ink);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.16em;
 }
