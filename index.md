@@ -2,7 +2,10 @@
 layout: layout.njk
 title: FCSE
 ---
+
 # FCSE
+
+
 
 I don't recommend thinking of this as a strict roadmap. Instead, think of it as a curated list of resources and tips from someone who loves computer science and wants to share what actually worked for them. I tried my best to explain how I felt *while* learning and the moments things started to click.
 
@@ -460,7 +463,7 @@ the server is down.
 - Advanced: If you've read OSTEP, try to implement the thread pool pattern on your own.
 - Advanced: trying using different concurrency models, for instance try using an event loop wihth `asyncio`.
 - Reading: [Architecture of Open Source Applications, Nginx](https://aosabook.org/en/v2/nginx.html)
-- Challenge: allow your server to server multiple websites at the same time. Each website's files should be stored in a separate folder. Here is a proposed configuration format. You can edit the `/etc/hosts` file to point the domain "blog.local" to localhost. Now you can use it in the browser. You server should distinguish from where to server based on the `Host` field that the browser adds to the request
+- Challenge: allow your server to server multiple websites at the same time. Each website's files should be stored in a separate folder. Here is a proposed configuration format. You can edit the `/etc/hosts` file to point the domain "blog.com" or "blog.test" to localhost. Now you can use it in the browser. You server should distinguish from where to server based on the `Host` field that the browser adds to the request
 
 ```json
 {
