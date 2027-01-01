@@ -7,9 +7,9 @@ title: FCSE
 
 
 
-I don't recommend thinking of this as a strict roadmap. Instead, think of it as a curated list of resources and tips from someone who loves computer science and wants to share what actually worked for them. I tried my best to explain how I felt *while* learning and the moments things started to click.
+I don't recommend thinking of this as a strict roadmap. Instead, think of it as a curated list of resources and tips from someone who loves computer science and wants to share what actually worked for them.
 
-I've been following curricula like [OSSU](https://cs.ossu.dev/#curriculum) or [Teach Yourself Computer Science](https://teachyourselfcs.com/). My goal with FCSE is to complement those courses and show students what lies ahead.
+I've been following curricula like [OSSU](https://cs.ossu.dev/#curriculum) or [Teach Yourself Computer Science](https://teachyourselfcs.com/). My goal with FCSE is to complement those resources and show students what lies ahead and *how it feels to learn CS*.
 
 🚧 NB: Some sections are incomplete. Your feedback is welcome!
 
@@ -467,18 +467,17 @@ the server is down.
 ```json
 {
   "port": 8080,
-  "root": "C:/user/pc/mywebsite",
-  "gzip": true,
-  "index": "index.html",
   "log_file": "C:/user/pc/logs/http.log",
   "servers": {
     "myblog": {
       "host": "blog.local",
-      "path": "C:/user/pc/blog"
+      "path": "C:/user/pc/blog",
+      "gzip": true,
     },
     "shop": {
       "host": "www.shop.local",
-      "path": "C:/user/pc/shop"
+      "path": "C:/user/pc/shop",
+      "gzip": false,
     }
   }
 }
